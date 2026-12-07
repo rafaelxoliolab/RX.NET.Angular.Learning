@@ -62,6 +62,19 @@ Update Database
 dotnet ef database update
 ```
 
+Update API after adding changes
+
+```cmd
+dotnet watch
+```
+
+If error when run 'dotnet watch'
+```cmd
+dotnet clean
+dotnet restore
+dotenet watch
+```
+
 Run Docker 
 ```cmd
 docker compose up -d
