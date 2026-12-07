@@ -62,6 +62,19 @@ Update Database
 dotnet ef database update
 ```
 
+Run Docker 
+```cmd
+docker compose up -d
+```
+<img width="807" height="185" alt="image" src="https://github.com/user-attachments/assets/914f3476-707b-4888-aad5-ce8114a23b79" />
+<img width="1612" height="922" alt="image" src="https://github.com/user-attachments/assets/481a16f2-8bc8-4462-b536-01db18473e9d" />
+
+
+```cmd
+docker compose down
+```
+
+## Update API
 Update API after adding changes
 
 ```cmd
@@ -73,16 +86,4 @@ If error when run 'dotnet watch'
 dotnet clean
 dotnet restore
 dotenet watch
-```
-
-Run Docker 
-```cmd
-docker compose up -d
-```
-<img width="807" height="185" alt="image" src="https://github.com/user-attachments/assets/914f3476-707b-4888-aad5-ce8114a23b79" />
-<img width="1612" height="922" alt="image" src="https://github.com/user-attachments/assets/481a16f2-8bc8-4462-b536-01db18473e9d" />
-
-
-```cmd
-docker compose down
 ```
