@@ -85,5 +85,9 @@ If error when run 'dotnet watch'
 ```cmd
 dotnet clean
 dotnet restore
-dotenet watch
+
+## Add gitignore file
+
+```
+dotnet new gitignore
 ```
