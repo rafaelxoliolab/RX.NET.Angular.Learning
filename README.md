@@ -48,8 +48,18 @@ dotnet add package Swashbuckle.AspNetCore.SwaggerUI
 ```
 
 Install EF
-``` cmd
+```cmd
 dotnet tool install -g dotnet-ef
+```
+Create new migration
+
+```cmd
+dotnet ef migrations add InitialCreate -o Data/Migrations
+```
+Update Database
+
+```cmd
+dotnet ef database update
 ```
 
 Run Docker 
@@ -62,4 +72,18 @@ docker compose up -d
 
 ```cmd
 docker compose down
+```
+
+## Update API
+Update API after adding changes
+
+```cmd
+dotnet watch
+```
+
+If error when run 'dotnet watch'
+```cmd
+dotnet clean
+dotnet restore
+dotenet watch
 ```
