@@ -1,4 +1,5 @@
 using Microsoft.EntityFrameworkCore;
+using RX.DatingApp.Api.Data;
 
 var builder = WebApplication.CreateBuilder(args);
 
